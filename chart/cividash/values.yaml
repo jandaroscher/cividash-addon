@@ -54,6 +54,10 @@ app:
   logLevel: info
   logChannel: stderr
   sessionSecureCookie: true
+  # false locks the instance for search engines (DASHBOARD_SEARCH_INDEXING):
+  # the admin setting "Allow search engines" no longer applies and every
+  # response carries X-Robots-Tag: noindex. Use false on staging/test.
+  searchIndexing: true
   civitasApiUrl: ""
   # Object storage for public media, used only with storage.type=s3.
   s3:
