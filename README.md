@@ -71,6 +71,7 @@ are absent or commented out there fall back to `default()` values in
 | `replicas.{web,fpm,queue}` | `2` / `2` / `1` | Deployment replica counts (the scheduler always runs once) |
 | `log_level` / `log_channel` | `info` / `stderr` | Production hardening, override only to loosen for debugging |
 | `session_secure_cookie` | `true` | Production hardening |
+| `search_indexing` | `true` | `false` locks the instance for search engines (staging/test); needs CiviDash with `DASHBOARD_SEARCH_INDEXING` |
 | `db.central` | `false` | `true`: create the database and its role in the central CORE Postgres (`central-db`) and read the credentials from there; `db.host`/`db.password` are then not needed — see [Database](docs/database.md) |
 | `db.host` | — | External PostgreSQL host, **required** unless `db.central`, vaulted |
 | `db.port` / `db.database` / `db.username` | `5432` / `cividash` / `cividash` | Optional overrides |
