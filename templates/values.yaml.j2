@@ -41,6 +41,7 @@ app:
   logLevel: "{{ inv_addons.cividash.log_level | default('info') }}"
   logChannel: "{{ inv_addons.cividash.log_channel | default('stderr') }}"
   sessionSecureCookie: {{ inv_addons.cividash.session_secure_cookie | default(true) | bool | lower }}
+  searchIndexing: {{ inv_addons.cividash.search_indexing | default(true) | bool | lower }}
   civitasApiUrl: "{{ inv_addons.cividash.civitas_api_url | default('') }}"
 {% set cividash_s3 = inv_addons.cividash.s3 | default({}) %}
   s3:

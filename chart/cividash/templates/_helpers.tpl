@@ -75,9 +75,11 @@ initContainers:
 {{- end }}
 {{- end -}}
 
-{{- define "cividash.platformCa.podAnnotations" -}}
-{{- if .Values.platformCa }}
+{{- define "cividash.podAnnotations" -}}
 annotations:
+  # envFrom is read at container start; roll pods when the app environment changes.
+  checksum/app-secret: {{ include (print $.Template.BasePath "/app-secret.yaml") . | sha256sum }}
+{{- if .Values.platformCa }}
   # The init container builds the bundle once per pod; roll pods on a CA change.
   checksum/platform-ca: {{ .Values.platformCa | sha256sum }}
 {{- end }}

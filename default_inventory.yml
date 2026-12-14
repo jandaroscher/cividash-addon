@@ -46,6 +46,9 @@ all:
             log_channel: stderr
             # Requires TLS in front of cividash-web (true by default).
             session_secure_cookie: true
+            # false on staging/test environments: never indexed by search
+            # engines, whatever the dashboard's admin setting says.
+            search_indexing: true
 
             # --- Keycloak ---------------------------------------------------
             # cividash client, used by the APP (not by APISIX) for the
