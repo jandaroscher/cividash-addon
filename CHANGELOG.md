@@ -5,8 +5,18 @@ All notable changes to this add-on are documented here. Format follows
 
 ## [Unreleased]
 
+## [1.8.4] - 2026-12-17
+
+### Changed
+
+- Images pinned to CiviDash `1.3.0` (media library with folders, two-factor
+  login, dashboard transfer as a package, sitemap and structured data, tile
+  sharing). See the CiviDash 1.3.0 release notes.
+
 ### Added
 
+- `inv_addons.cividash.search_indexing` (default `true`). `false` locks the
+  instance for search engines, for staging and test installations.
 - Every container now runs with `readOnlyRootFilesystem: true`, as the
   CIVITAS/CORE 2 policies require. The paths the app and nginx write to
   (`storage/`, `bootstrap/cache`, `/tmp`, nginx's `conf.d`) are pod-local
@@ -204,7 +214,8 @@ First public release.
   `readOnlyRootFilesystem` is not set, see
   [docs/core-guideline-conformance.md](docs/core-guideline-conformance.md).
 
-[Unreleased]: https://github.com/jandaroscher/cividash-addon/compare/v1.8.3...main
+[Unreleased]: https://github.com/jandaroscher/cividash-addon/compare/v1.8.4...main
+[1.8.4]: https://github.com/jandaroscher/cividash-addon/releases/tag/v1.8.4
 [1.8.3]: https://github.com/jandaroscher/cividash-addon/releases/tag/v1.8.3
 [1.8.2]: https://github.com/jandaroscher/cividash-addon/releases/tag/v1.8.2
 [1.8.1]: https://github.com/jandaroscher/cividash-addon/releases/tag/v1.8.1
