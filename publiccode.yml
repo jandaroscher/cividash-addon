@@ -13,7 +13,7 @@ applicationSuite: CiviDash
 url: "https://github.com/jandaroscher/cividash-addon"
 softwareType: addon
 
-softwareVersion: 1.9.0
+softwareVersion: 1.8.4
 releaseDate: "2026-12-17"
 
 platforms:

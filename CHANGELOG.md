@@ -5,7 +5,7 @@ All notable changes to this add-on are documented here. Format follows
 
 ## [Unreleased]
 
-## [1.9.0] - 2026-12-17
+## [1.8.4] - 2026-12-17
 
 ### Changed
 
@@ -214,8 +214,8 @@ First public release.
   `readOnlyRootFilesystem` is not set, see
   [docs/core-guideline-conformance.md](docs/core-guideline-conformance.md).
 
-[Unreleased]: https://github.com/jandaroscher/cividash-addon/compare/v1.9.0...main
-[1.9.0]: https://github.com/jandaroscher/cividash-addon/releases/tag/v1.9.0
+[Unreleased]: https://github.com/jandaroscher/cividash-addon/compare/v1.8.4...main
+[1.8.4]: https://github.com/jandaroscher/cividash-addon/releases/tag/v1.8.4
 [1.8.3]: https://github.com/jandaroscher/cividash-addon/releases/tag/v1.8.3
 [1.8.2]: https://github.com/jandaroscher/cividash-addon/releases/tag/v1.8.2
 [1.8.1]: https://github.com/jandaroscher/cividash-addon/releases/tag/v1.8.1
